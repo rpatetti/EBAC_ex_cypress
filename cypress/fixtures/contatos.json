@@ -1,0 +1,22 @@
+{
+  "joao": {
+    "nome": "João da Silva",
+    "email": "joao@email.com",
+    "telefone": "11999998888"
+  },
+  "mariaOriginal": {
+    "nome": "Maria Oliveira",
+    "email": "maria@email.com",
+    "telefone": "11988887777"
+  },
+  "mariaEditada": {
+    "nome": "Maria Souza",
+    "email": "maria@email.com",
+    "telefone": "11988887777"
+  },
+  "carlos": {
+    "nome": "Carlos Teste",
+    "email": "carlos@email.com",
+    "telefone": "11922221111"
+  }
+}
